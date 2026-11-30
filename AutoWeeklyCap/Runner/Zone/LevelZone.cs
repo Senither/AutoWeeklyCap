@@ -25,6 +25,8 @@ public static class LevelZone
         new(57, 1066), // The Vault
         new(59, 1109), // The Great Gubal Library
         new(61, 1142), // Sirensong Sea
+        new(63, 1367), // Shisui of the Violet Tides
+        new(65, 1143), // Bardam's Mettle
         new(67, 1144), // Doma Castle
         new(69, 1145), // Castrum Abania
         new(71, 837), // Holminster
